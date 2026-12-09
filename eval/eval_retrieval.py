@@ -15,6 +15,9 @@ from pathlib import Path
 
 sys.path.insert(0, "src")
 from vari.retrieval import VectorSearch  # noqa: E402
+from vari.keyword import KeywordSearch
+from vari.hybrid import HybridSearch
+from vari.rerank import RerankSearch
 
 GOLDEN = Path("eval/golden.jsonl")
 RESULTS = Path("eval/results")
@@ -77,11 +80,11 @@ def make_searcher(method: str):
     if method == "vector":
         return VectorSearch()
     if method == "keyword":
-        from vari.keyword import KeywordSearch
         return KeywordSearch()
     if method == "hybrid":
-        from vari.hybrid import HybridSearch
         return HybridSearch()
+    if method == "rerank":
+        return RerankSearch()
     sys.exit(f"Unknown method '{method}'. Use vector, keyword or hybrid.")
 
 
