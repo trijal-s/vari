@@ -9,13 +9,13 @@ from vari.hybrid import HybridSearch
 import os
 
 MODEL_NAME = os.getenv("RERANK_MODEL", "cross-encoder/ms-marco-MiniLM-L-6-v2")
-CANDIDATES = int(os.getenv("RERANK_CANDIDATES", "30"))
+CANDIDATES = int(os.getenv("RERANK_CANDIDATES", "30"))  
 
 
 class RerankSearch:
     def __init__(self, base=None, model_name: str = MODEL_NAME, candidates: int = CANDIDATES):
         self.base = base or HybridSearch()
-        self.model = CrossEncoder(model_name)
+        self.model = CrossEncoder(model_name, max_length=512)
         self.candidates = candidates
 
     def search(self, question: str, k: int = 5):

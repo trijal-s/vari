@@ -2,77 +2,75 @@
   "method": "rerank",
   "overall": {
     "n": 46,
-    "hit1": 0.261,
-    "hit5": 0.739,
-    "recall5": 0.696,
-    "mrr": 0.455
+    "hit1": 0.478,
+    "hit5": 0.826,
+    "recall5": 0.772,
+    "mrr": 0.616
   },
   "by_group": {
     "author:gemini": {
       "n": 39,
-      "hit1": 0.308,
-      "hit5": 0.692,
-      "recall5": 0.667,
-      "mrr": 0.47
+      "hit1": 0.462,
+      "hit5": 0.821,
+      "recall5": 0.782,
+      "mrr": 0.606
     },
     "author:trijal": {
       "n": 7,
-      "hit1": 0.0,
-      "hit5": 1.0,
-      "recall5": 0.857,
-      "mrr": 0.374
+      "hit1": 0.571,
+      "hit5": 0.857,
+      "recall5": 0.714,
+      "mrr": 0.671
     },
     "type:freshness": {
       "n": 7,
-      "hit1": 0.143,
-      "hit5": 0.857,
-      "recall5": 0.786,
-      "mrr": 0.464
+      "hit1": 0.286,
+      "hit5": 1.0,
+      "recall5": 0.929,
+      "mrr": 0.6
     },
     "type:multi": {
       "n": 4,
       "hit1": 0.25,
-      "hit5": 0.75,
-      "recall5": 0.5,
-      "mrr": 0.528
+      "hit5": 1.0,
+      "recall5": 0.75,
+      "mrr": 0.562
     },
     "type:paraphrase": {
       "n": 35,
-      "hit1": 0.286,
-      "hit5": 0.714,
-      "recall5": 0.7,
-      "mrr": 0.445
+      "hit1": 0.543,
+      "hit5": 0.771,
+      "recall5": 0.743,
+      "mrr": 0.625
     }
   },
   "freshness_outdated_ranked_first": [
     "g001",
-    "g004",
-    "g011",
     "g012",
     "g013",
     "g051"
   ],
   "unanswerable_top_scores": {
-    "g005": -7.421,
-    "g007": -10.326,
-    "g008": -7.402,
-    "g049": -5.602,
-    "g050": -8.677
+    "g005": 0.071,
+    "g007": 0.011,
+    "g008": 0.008,
+    "g049": 0.01,
+    "g050": 0.001
   },
-  "answerable_top_scores_avg": 2.135,
+  "answerable_top_scores_avg": 0.644,
   "misses": [
     {
-      "id": "g013",
-      "question": "I sell goods but also do some small repair work on the side. Can I still be in the composition scheme?",
+      "id": "g009",
+      "question": "is my small crochet needs the gst",
       "gold": [
-        "gst_faq_2018:ch2:q21"
+        "gst_faq_2018:ch1:q20"
       ],
       "top5": [
-        "gst_faq_2018:ch2:q26",
-        "gst_traders_faq:ch1:q15",
-        "gst_traders_faq:ch1:q10",
-        "gst_faq_2018:ch21:q24",
-        "gst_faq_2018:ch2:q20"
+        "gst_traders_faq:ch1:q27",
+        "gst_faq_2018:ch3:q7",
+        "gst_traders_faq:ch1:q7",
+        "gst_faq_2018:ch7:q52",
+        "gst_faq_2018:ch8:q32"
       ]
     },
     {
@@ -82,11 +80,11 @@
         "gst_faq_2018:ch2:q41"
       ],
       "top5": [
-        "gst_faq_2018:ch2:q26",
-        "gst_faq_2018:ch7:q52",
-        "gst_faq_2018:ch3:q35",
-        "gst_faq_2018:ch17:q3",
-        "gst_faq_2018:ch21:q24"
+        "gst_traders_faq:ch1:q7",
+        "gst_faq_2018:ch2:q21",
+        "gst_traders_faq:ch1:q10",
+        "gst_faq_2018:ch2:q34",
+        "gst_traders_faq:ch1:q15"
       ]
     },
     {
@@ -97,10 +95,10 @@
       ],
       "top5": [
         "gst_faq_2018:ch3:q8",
-        "gst_faq_2018:ch3:q18",
-        "gst_faq_2018:ch3:q50",
-        "gst_faq_2018:ch13:q21",
-        "gst_faq_2018:ch2:q34"
+        "gst_faq_2018:ch2:q34",
+        "gst_faq_2018:ch24:q13",
+        "gst_faq_2018:ch12:q23",
+        "gst_faq_2018:ch2:q35"
       ]
     },
     {
@@ -110,53 +108,11 @@
         "gst_faq_2018:ch5:q16"
       ],
       "top5": [
-        "gst_faq_2018:ch25:q7",
+        "gst_faq_2018:ch13:q81",
         "gst_faq_2018:ch13:q60",
-        "gst_faq_2018:ch8:q32",
-        "gst_faq_2018:ch5:q2",
-        "gst_faq_2018:ch13:q53"
-      ]
-    },
-    {
-      "id": "g035",
-      "question": "Can I take credit for the GST I paid on raw materials for my business?",
-      "gold": [
-        "gst_rate_changes_2025:ch1:q6"
-      ],
-      "top5": [
-        "gst_rate_changes_2025:ch1:q23",
-        "gst_rate_changes_2025:ch1:q40",
-        "gst_traders_faq:ch1:q6",
-        "gst_rate_changes_2025:ch1:q21",
-        "gst_faq_2018:ch10:q5"
-      ]
-    },
-    {
-      "id": "g037",
-      "question": "Some things I buy are used for both taxable and tax-free items I sell. Can I claim the full GST on them?",
-      "gold": [
-        "gst_faq_2018:ch10:q25"
-      ],
-      "top5": [
-        "gst_faq_2018:ch10:q19",
-        "gst_faq_2018:ch8:q32",
-        "gst_faq_2018:ch21:q10",
-        "gst_faq_2018:ch20:q3",
-        "gst_faq_2018:ch24:q4"
-      ]
-    },
-    {
-      "id": "g038",
-      "question": "I'm moving my shop from normal GST to the composition scheme. What happens to the GST credit I already took on my stock?",
-      "gold": [
-        "gst_faq_2018:ch10:q30"
-      ],
-      "top5": [
-        "gst_traders_faq:ch1:q18",
-        "gst_faq_2018:ch24:q8",
-        "gst_faq_2018:ch2:q31",
-        "gst_faq_2018:ch2:q32",
-        "gst_faq_2018:ch2:q17"
+        "gst_faq_2018:ch13:q53",
+        "gst_faq_2018:ch24:q9",
+        "gst_faq_2018:ch13:q110"
       ]
     },
     {
@@ -167,10 +123,10 @@
       ],
       "top5": [
         "gst_traders_faq:ch1:q18",
-        "gst_faq_2018:ch2:q32",
-        "gst_faq_2018:ch2:q45",
-        "gst_faq_2018:ch24:q8",
-        "gst_faq_2018:ch1:q22"
+        "gst_faq_2018:ch1:q22",
+        "gst_faq_2018:ch21:q10",
+        "gst_faq_2018:ch2:q17",
+        "gst_faq_2018:ch2:q21"
       ]
     },
     {
@@ -181,10 +137,10 @@
       ],
       "top5": [
         "gst_faq_2018:ch7:q52",
-        "gst_traders_faq:ch1:q27",
+        "gst_faq_2018:ch3:q7",
         "gst_traders_faq:ch1:q2",
         "gst_faq_2018:ch7:q54",
-        "gst_faq_2018:ch3:q7"
+        "gst_traders_faq:ch1:q27"
       ]
     },
     {
@@ -194,11 +150,11 @@
         "gst_faq_2018:ch12:q15"
       ],
       "top5": [
-        "gst_faq_2018:ch12:q14",
-        "gst_faq_2018:ch24:q23",
+        "gst_faq_2018:ch15:q5",
+        "gst_faq_2018:ch15:q4",
         "gst_faq_2018:ch12:q2",
-        "gst_faq_2018:ch13:q16",
-        "gst_faq_2018:ch12:q22"
+        "gst_faq_2018:ch1:q28",
+        "gst_faq_2018:ch7:q32"
       ]
     },
     {
@@ -208,26 +164,11 @@
         "gst_faq_2018:ch14:q33"
       ],
       "top5": [
+        "gst_faq_2018:ch21:q13",
+        "gst_faq_2018:ch14:q36",
+        "gst_faq_2018:ch21:q10",
         "gst_traders_faq:ch1:q6",
-        "gst_faq_2018:ch21:q10",
-        "gst_rate_changes_2025:ch1:q8",
-        "gst_faq_2018:ch21:q36",
-        "gst_faq_2018:ch21:q19"
-      ]
-    },
-    {
-      "id": "g048",
-      "question": "There's extra money sitting in my GST cash balance after paying tax. Can I get it refunded?",
-      "gold": [
-        "gst_faq_2018:ch7:q39",
-        "gst_faq_2018:ch14:q86"
-      ],
-      "top5": [
-        "gst_faq_2018:ch24:q23",
-        "gst_faq_2018:ch14:q19",
-        "gst_faq_2018:ch21:q10",
-        "gst_faq_2018:ch7:q82",
-        "gst_faq_2018:ch24:q20"
+        "gst_faq_2018:ch14:q56"
       ]
     }
   ],
@@ -241,14 +182,14 @@
         "gst_traders_faq:ch1:q7",
         "gst_traders_faq:ch1:q27",
         "gst_faq_2018:ch3:q38",
-        "gst_faq_2018:ch2:q17",
-        "gst_faq_2018:ch1:q20"
+        "gst_faq_2018:ch23:q11",
+        "gst_faq_2018:ch2:q17"
       ],
-      "top_score": 1.7,
+      "top_score": 0.466,
       "hit1": 0,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.25,
+      "mrr": 0.2,
       "gold": [
         "gst_faq_2018:ch2:q17"
       ],
@@ -260,17 +201,17 @@
       "author": "trijal",
       "question": "Up to what yearly sales can I join the composition scheme?",
       "top5": [
-        "gst_faq_2018:ch2:q21",
         "gst_faq_2018:ch1:q22",
-        "gst_traders_faq:ch1:q12",
+        "gst_faq_2018:ch2:q21",
         "gst_faq_2018:ch2:q23",
-        "gst_faq_2018:ch10:q27"
+        "gst_traders_faq:ch1:q12",
+        "gst_faq_2018:ch2:q17"
       ],
-      "top_score": 0.947,
-      "hit1": 0,
+      "top_score": 0.846,
+      "hit1": 1,
       "hit5": 1,
       "recall5": 0.5,
-      "mrr": 0.5,
+      "mrr": 1.0,
       "gold": [
         "gst_faq_2018:ch2:q19",
         "gst_faq_2018:ch1:q22"
@@ -283,17 +224,17 @@
       "author": "trijal",
       "question": "I run a beauty parlour. Can I use the composition scheme?",
       "top5": [
-        "gst_faq_2018:ch2:q25",
-        "gst_traders_faq:ch1:q14",
         "gst_faq_2018:ch2:q21",
-        "gst_faq_2018:ch21:q24",
-        "gst_traders_faq:ch1:q15"
+        "gst_faq_2018:ch1:q22",
+        "gst_traders_faq:ch1:q10",
+        "gst_faq_2018:ch2:q17",
+        "gst_faq_2018:ch2:q34"
       ],
-      "top_score": -0.563,
-      "hit1": 0,
+      "top_score": 0.763,
+      "hit1": 1,
       "hit5": 1,
       "recall5": 0.5,
-      "mrr": 0.3333333333333333,
+      "mrr": 1.0,
       "gold": [
         "gst_faq_2018:ch2:q21",
         "gst_faq_2018:ch2:q20"
@@ -305,21 +246,21 @@
       "author": "trijal",
       "question": "If my sales cross the composition limit in December, can I stay in the scheme till March?",
       "top5": [
-        "gst_traders_faq:ch1:q12",
         "gst_faq_2018:ch2:q23",
+        "gst_traders_faq:ch1:q12",
         "gst_faq_2018:ch10:q27",
-        "gst_faq_2018:ch2:q21",
-        "gst_faq_2018:ch2:q26"
+        "gst_faq_2018:ch1:q22",
+        "gst_faq_2018:ch2:q21"
       ],
-      "top_score": 5.326,
-      "hit1": 0,
+      "top_score": 0.99,
+      "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.5,
+      "mrr": 1.0,
       "gold": [
         "gst_faq_2018:ch2:q23"
       ],
-      "outdated_first": 1
+      "outdated_first": 0
     },
     {
       "id": "g005",
@@ -327,13 +268,13 @@
       "author": "trijal",
       "question": "Which bank gives the cheapest loan for a small shop?",
       "top5": [
-        "gst_traders_faq:ch1:q7",
-        "gst_traders_faq:ch1:q27",
-        "gst_faq_2018:ch7:q52",
+        "gst_faq_2018:ch23:q4",
+        "gst_faq_2018:ch7:q19",
         "gst_faq_2018:ch1:q12",
-        "gst_traders_faq:ch1:q8"
+        "gst_traders_faq:ch1:q27",
+        "gst_faq_2018:ch21:q70"
       ],
-      "top_score": -7.421
+      "top_score": 0.071
     },
     {
       "id": "g006",
@@ -341,17 +282,17 @@
       "author": "trijal",
       "question": "I'm not registered under GST yet. Can I still get back the GST I paid on my stock?",
       "top5": [
-        "gst_faq_2018:ch3:q12",
-        "gst_traders_faq:ch1:q26",
         "gst_faq_2018:ch3:q2",
         "gst_faq_2018:ch13:q65",
-        "gst_faq_2018:ch7:q52"
+        "gst_traders_faq:ch1:q26",
+        "gst_faq_2018:ch3:q12",
+        "gst_faq_2018:ch14:q27"
       ],
-      "top_score": 4.364,
-      "hit1": 0,
+      "top_score": 0.696,
+      "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.3333333333333333,
+      "mrr": 1.0,
       "gold": [
         "gst_faq_2018:ch3:q2"
       ]
@@ -362,13 +303,13 @@
       "author": "trijal",
       "question": "i have job that pays 50k but i have other side hustles like yt,ugc and crochet bussiness while combining them i wiill get 1l i need to pay tax?",
       "top5": [
-        "gst_faq_2018:ch7:q2",
-        "gst_faq_2018:ch7:q52",
-        "gst_faq_2018:ch1:q12",
-        "gst_faq_2018:ch21:q41",
-        "gst_faq_2018:ch7:q68"
+        "gst_traders_faq:ch1:q7",
+        "gst_faq_2018:ch1:q20",
+        "gst_faq_2018:ch9:q2",
+        "gst_traders_faq:ch1:q11",
+        "gst_faq_2018:ch7:q64"
       ],
-      "top_score": -10.326
+      "top_score": 0.011
     },
     {
       "id": "g008",
@@ -376,13 +317,13 @@
       "author": "trijal",
       "question": "how can i filw itr",
       "top5": [
-        "gst_faq_2018:ch10:q27",
-        "gst_faq_2018:ch10:q17",
-        "gst_faq_2018:ch10:q6",
-        "gst_faq_2018:ch1:q12",
-        "gst_faq_2018:ch13:q21"
+        "gst_faq_2018:ch12:q13",
+        "gst_faq_2018:ch25:q10",
+        "gst_faq_2018:ch12:q20",
+        "gst_faq_2018:ch12:q2",
+        "gst_faq_2018:ch16:q28"
       ],
-      "top_score": -7.402
+      "top_score": 0.008
     },
     {
       "id": "g009",
@@ -391,16 +332,16 @@
       "question": "is my small crochet needs the gst",
       "top5": [
         "gst_traders_faq:ch1:q27",
+        "gst_faq_2018:ch3:q7",
         "gst_traders_faq:ch1:q7",
-        "gst_rate_changes_2025:ch1:q37",
-        "gst_faq_2018:ch3:q38",
-        "gst_faq_2018:ch1:q20"
+        "gst_faq_2018:ch7:q52",
+        "gst_faq_2018:ch8:q32"
       ],
-      "top_score": -1.217,
+      "top_score": 0.044,
       "hit1": 0,
-      "hit5": 1,
-      "recall5": 1.0,
-      "mrr": 0.2,
+      "hit5": 0,
+      "recall5": 0.0,
+      "mrr": 0.0,
       "gold": [
         "gst_faq_2018:ch1:q20"
       ]
@@ -411,17 +352,17 @@
       "author": "gemini",
       "question": "whats the turnover limit to join composition scheme now? i heard 75 lakh",
       "top5": [
+        "gst_faq_2018:ch1:q22",
         "gst_faq_2018:ch2:q19",
         "gst_traders_faq:ch1:q8",
         "gst_faq_2018:ch2:q23",
-        "gst_traders_faq:ch1:q12",
-        "gst_faq_2018:ch1:q22"
+        "gst_traders_faq:ch1:q12"
       ],
-      "top_score": 5.616,
-      "hit1": 1,
+      "top_score": 0.958,
+      "hit1": 0,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 1.0,
+      "mrr": 0.5,
       "gold": [
         "gst_faq_2018:ch2:q19"
       ],
@@ -433,21 +374,21 @@
       "author": "gemini",
       "question": "my kirana sales went above the composition limit in december. can i continue in the scheme till march?",
       "top5": [
-        "gst_traders_faq:ch1:q12",
         "gst_faq_2018:ch2:q23",
-        "gst_faq_2018:ch10:q27",
-        "gst_faq_2018:ch2:q26",
-        "gst_faq_2018:ch2:q21"
+        "gst_traders_faq:ch1:q12",
+        "gst_faq_2018:ch1:q22",
+        "gst_faq_2018:ch2:q21",
+        "gst_faq_2018:ch10:q27"
       ],
-      "top_score": 2.646,
-      "hit1": 0,
+      "top_score": 0.933,
+      "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.5,
+      "mrr": 1.0,
       "gold": [
         "gst_faq_2018:ch2:q23"
       ],
-      "outdated_first": 1
+      "outdated_first": 0
     },
     {
       "id": "g012",
@@ -459,9 +400,9 @@
         "gst_faq_2018:ch2:q32",
         "gst_traders_faq:ch1:q15",
         "gst_faq_2018:ch1:q22",
-        "gst_faq_2018:ch24:q8"
+        "gst_faq_2018:ch2:q17"
       ],
-      "top_score": 3.164,
+      "top_score": 0.817,
       "hit1": 0,
       "hit5": 1,
       "recall5": 1.0,
@@ -477,17 +418,17 @@
       "author": "gemini",
       "question": "I sell goods but also do some small repair work on the side. Can I still be in the composition scheme?",
       "top5": [
-        "gst_faq_2018:ch2:q26",
-        "gst_traders_faq:ch1:q15",
         "gst_traders_faq:ch1:q10",
-        "gst_faq_2018:ch21:q24",
-        "gst_faq_2018:ch2:q20"
+        "gst_faq_2018:ch2:q21",
+        "gst_faq_2018:ch1:q22",
+        "gst_faq_2018:ch2:q20",
+        "gst_traders_faq:ch1:q15"
       ],
-      "top_score": -1.462,
+      "top_score": 0.649,
       "hit1": 0,
-      "hit5": 0,
-      "recall5": 0.0,
-      "mrr": 0.0,
+      "hit5": 1,
+      "recall5": 1.0,
+      "mrr": 0.5,
       "gold": [
         "gst_faq_2018:ch2:q21"
       ],
@@ -499,13 +440,13 @@
       "author": "gemini",
       "question": "I have one shop in Chennai and another in Bangalore. Can I take the simpler scheme for only the Chennai shop?",
       "top5": [
-        "gst_faq_2018:ch2:q26",
-        "gst_faq_2018:ch7:q52",
-        "gst_faq_2018:ch3:q35",
-        "gst_faq_2018:ch17:q3",
-        "gst_faq_2018:ch21:q24"
+        "gst_traders_faq:ch1:q7",
+        "gst_faq_2018:ch2:q21",
+        "gst_traders_faq:ch1:q10",
+        "gst_faq_2018:ch2:q34",
+        "gst_traders_faq:ch1:q15"
       ],
-      "top_score": -7.962,
+      "top_score": 0.002,
       "hit1": 0,
       "hit5": 0,
       "recall5": 0.0,
@@ -520,17 +461,17 @@
       "author": "gemini",
       "question": "did the new GST changes this year change the limit for when a shop must register?",
       "top5": [
-        "gst_traders_faq:ch1:q2",
-        "gst_faq_2018:ch3:q4",
         "gst_rate_changes_2025:ch1:q2",
-        "gst_faq_2018:ch3:q41",
-        "gst_faq_2018:ch3:q7"
+        "gst_faq_2018:ch3:q4",
+        "gst_faq_2018:ch8:q6",
+        "gst_traders_faq:ch1:q2",
+        "gst_faq_2018:ch24:q6"
       ],
-      "top_score": 0.518,
-      "hit1": 0,
+      "top_score": 0.861,
+      "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.3333333333333333,
+      "mrr": 1.0,
       "gold": [
         "gst_rate_changes_2025:ch1:q2"
       ]
@@ -542,12 +483,12 @@
       "question": "I applied for GST registration online. How do I know my application actually went through?",
       "top5": [
         "gst_faq_2018:ch7:q58",
-        "gst_faq_2018:ch23:q7",
         "gst_faq_2018:ch3:q45",
-        "gst_faq_2018:ch7:q54",
+        "gst_faq_2018:ch23:q7",
+        "gst_faq_2018:ch3:q18",
         "gst_faq_2018:ch3:q43"
       ],
-      "top_score": 4.247,
+      "top_score": 0.988,
       "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
@@ -564,14 +505,14 @@
       "top5": [
         "gst_faq_2018:ch13:q121",
         "gst_faq_2018:ch7:q58",
-        "gst_faq_2018:ch6:q5",
-        "gst_faq_2018:ch21:q45",
-        "gst_faq_2018:ch14:q94"
+        "gst_faq_2018:ch7:q59",
+        "gst_faq_2018:ch3:q28",
+        "gst_faq_2018:ch6:q5"
       ],
-      "top_score": 3.448,
+      "top_score": 0.593,
       "hit1": 0,
       "hit5": 1,
-      "recall5": 0.5,
+      "recall5": 1.0,
       "mrr": 0.5,
       "gold": [
         "gst_faq_2018:ch7:q58",
@@ -585,12 +526,12 @@
       "question": "Do I have to pay any fee to get GST registration?",
       "top5": [
         "gst_faq_2018:ch7:q53",
-        "gst_faq_2018:ch3:q9",
-        "gst_faq_2018:ch3:q12",
         "gst_faq_2018:ch7:q52",
-        "gst_faq_2018:ch7:q54"
+        "gst_faq_2018:ch3:q12",
+        "gst_faq_2018:ch7:q54",
+        "gst_faq_2018:ch7:q51"
       ],
-      "top_score": 10.091,
+      "top_score": 0.999,
       "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
@@ -605,17 +546,17 @@
       "author": "gemini",
       "question": "I make homemade snacks and sweets to sell. what GST do I charge on them now?",
       "top5": [
-        "gst_faq_2018:ch8:q32",
-        "gst_rate_changes_2025:ch1:q46",
-        "gst_rate_changes_2025:ch1:q15",
         "gst_faq_2018:ch1:q12",
+        "gst_faq_2018:ch8:q34",
+        "gst_faq_2018:ch8:q32",
+        "gst_rate_changes_2025:ch1:q15",
         "gst_faq_2018:ch7:q2"
       ],
-      "top_score": -3.59,
+      "top_score": 0.027,
       "hit1": 0,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.3333333333333333,
+      "mrr": 0.25,
       "gold": [
         "gst_rate_changes_2025:ch1:q15"
       ]
@@ -628,11 +569,11 @@
       "top5": [
         "gst_rate_changes_2025:ch1:q16",
         "gst_faq_2018:ch8:q32",
-        "gst_faq_2018:ch21:q41",
-        "gst_faq_2018:ch25:q7",
-        "gst_faq_2018:ch2:q32"
+        "gst_faq_2018:ch1:q12",
+        "gst_faq_2018:ch8:q34",
+        "gst_faq_2018:ch21:q70"
       ],
-      "top_score": -0.695,
+      "top_score": 0.606,
       "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
@@ -647,17 +588,17 @@
       "author": "gemini",
       "question": "How much GST on cycles and cycle spare parts these days?",
       "top5": [
-        "gst_rate_changes_2025:ch1:q34",
         "gst_rate_changes_2025:ch1:q36",
-        "gst_rate_changes_2025:ch1:q20",
-        "gst_rate_changes_2025:ch1:q30",
-        "gst_rate_changes_2025:ch1:q31"
+        "gst_rate_changes_2025:ch1:q33",
+        "gst_rate_changes_2025:ch1:q34",
+        "gst_rate_changes_2025:ch1:q28",
+        "gst_rate_changes_2025:ch1:q50"
       ],
-      "top_score": 0.62,
-      "hit1": 0,
+      "top_score": 0.824,
+      "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.5,
+      "mrr": 1.0,
       "gold": [
         "gst_rate_changes_2025:ch1:q36"
       ]
@@ -669,12 +610,12 @@
       "question": "what is the gst on bath soap now",
       "top5": [
         "gst_rate_changes_2025:ch1:q44",
-        "gst_rate_changes_2025:ch1:q55",
-        "gst_faq_2018:ch1:q1",
-        "gst_faq_2018:ch23:q1",
-        "gst_faq_2018:ch1:q12"
+        "gst_rate_changes_2025:ch1:q46",
+        "gst_rate_changes_2025:ch1:q45",
+        "gst_faq_2018:ch1:q12",
+        "gst_rate_changes_2025:ch1:q65"
       ],
-      "top_score": 4.609,
+      "top_score": 0.947,
       "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
@@ -690,12 +631,12 @@
       "question": "I have an optical shop. Is GST the same on power glasses and normal sunglasses?",
       "top5": [
         "gst_rate_changes_2025:ch1:q53",
-        "gst_faq_2018:ch3:q9",
-        "gst_faq_2018:ch25:q7",
-        "gst_faq_2018:ch3:q41",
-        "gst_rate_changes_2025:ch1:q46"
+        "gst_faq_2018:ch1:q12",
+        "gst_faq_2018:ch3:q29",
+        "gst_traders_faq:ch1:q18",
+        "gst_faq_2018:ch8:q32"
       ],
-      "top_score": -2.584,
+      "top_score": 0.165,
       "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
@@ -711,12 +652,12 @@
       "question": "I sell ACs, TVs and dishwashers. What GST rate should I charge?",
       "top5": [
         "gst_rate_changes_2025:ch1:q55",
+        "gst_faq_2018:ch1:q12",
+        "gst_faq_2018:ch7:q73",
         "gst_rate_changes_2025:ch1:q50",
-        "gst_rate_changes_2025:ch1:q64",
-        "gst_rate_changes_2025:ch1:q65",
-        "gst_rate_changes_2025:ch1:q11"
+        "gst_traders_faq:ch1:q18"
       ],
-      "top_score": 5.374,
+      "top_score": 0.998,
       "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
@@ -731,17 +672,17 @@
       "author": "gemini",
       "question": "I run a ladies beauty parlour. How much GST now, and can I claim back GST on the products I buy?",
       "top5": [
-        "gst_rate_changes_2025:ch1:q72",
         "gst_faq_2018:ch21:q10",
+        "gst_rate_changes_2025:ch1:q72",
+        "gst_faq_2018:ch24:q4",
         "gst_faq_2018:ch21:q19",
-        "gst_faq_2018:ch24:q8",
-        "gst_rate_changes_2025:ch1:q53"
+        "gst_faq_2018:ch24:q9"
       ],
-      "top_score": -1.975,
-      "hit1": 1,
+      "top_score": 0.145,
+      "hit1": 0,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 1.0,
+      "mrr": 0.5,
       "gold": [
         "gst_rate_changes_2025:ch1:q72"
       ]
@@ -752,17 +693,17 @@
       "author": "gemini",
       "question": "From which date did the new reduced GST rates start?",
       "top5": [
-        "gst_rate_changes_2025:ch1:q8",
-        "gst_faq_2018:ch25:q13",
         "gst_rate_changes_2025:ch1:q1",
-        "gst_rate_changes_2025:ch1:q9",
-        "gst_rate_changes_2025:ch1:q11"
+        "gst_faq_2018:ch25:q13",
+        "gst_faq_2018:ch21:q35",
+        "gst_rate_changes_2025:ch1:q8",
+        "gst_rate_changes_2025:ch1:q26"
       ],
-      "top_score": 5.222,
-      "hit1": 0,
+      "top_score": 0.865,
+      "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.3333333333333333,
+      "mrr": 1.0,
       "gold": [
         "gst_rate_changes_2025:ch1:q1"
       ]
@@ -774,12 +715,12 @@
       "question": "I am a tailor with GST registration. How many days do I have to give the bill after finishing the stitching?",
       "top5": [
         "gst_faq_2018:ch3:q8",
-        "gst_faq_2018:ch3:q18",
-        "gst_faq_2018:ch3:q50",
-        "gst_faq_2018:ch13:q21",
-        "gst_faq_2018:ch2:q34"
+        "gst_faq_2018:ch2:q34",
+        "gst_faq_2018:ch24:q13",
+        "gst_faq_2018:ch12:q23",
+        "gst_faq_2018:ch2:q35"
       ],
-      "top_score": 0.85,
+      "top_score": 0.034,
       "hit1": 0,
       "hit5": 0,
       "recall5": 0.0,
@@ -794,13 +735,13 @@
       "author": "gemini",
       "question": "When exactly should I give the GST bill to a customer who is buying goods from my shop?",
       "top5": [
-        "gst_faq_2018:ch25:q7",
+        "gst_faq_2018:ch13:q81",
         "gst_faq_2018:ch13:q60",
-        "gst_faq_2018:ch8:q32",
-        "gst_faq_2018:ch5:q2",
-        "gst_faq_2018:ch13:q53"
+        "gst_faq_2018:ch13:q53",
+        "gst_faq_2018:ch24:q9",
+        "gst_faq_2018:ch13:q110"
       ],
-      "top_score": 2.845,
+      "top_score": 0.046,
       "hit1": 0,
       "hit5": 0,
       "recall5": 0.0,
@@ -815,17 +756,17 @@
       "author": "gemini",
       "question": "I'm in the composition scheme. Can I show GST separately on my customer's bill?",
       "top5": [
-        "gst_traders_faq:ch1:q18",
-        "gst_faq_2018:ch2:q32",
         "gst_faq_2018:ch2:q27",
-        "gst_faq_2018:ch2:q39",
-        "gst_traders_faq:ch1:q16"
+        "gst_faq_2018:ch1:q22",
+        "gst_traders_faq:ch1:q18",
+        "gst_faq_2018:ch13:q53",
+        "gst_traders_faq:ch1:q15"
       ],
-      "top_score": 1.715,
-      "hit1": 0,
+      "top_score": 0.269,
+      "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.3333333333333333,
+      "mrr": 1.0,
       "gold": [
         "gst_faq_2018:ch2:q27"
       ]
@@ -837,12 +778,12 @@
       "question": "If I'm in the composition scheme and can't give a tax invoice, what kind of bill do I give customers?",
       "top5": [
         "gst_traders_faq:ch1:q15",
+        "gst_faq_2018:ch13:q53",
         "gst_faq_2018:ch2:q27",
-        "gst_faq_2018:ch2:q21",
-        "gst_faq_2018:ch2:q25",
-        "gst_traders_faq:ch1:q14"
+        "gst_faq_2018:ch2:q17",
+        "gst_faq_2018:ch13:q52"
       ],
-      "top_score": 3.844,
+      "top_score": 0.556,
       "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
@@ -858,17 +799,17 @@
       "author": "gemini",
       "question": "a customer returned something i sold. what do i do on the gst side for that?",
       "top5": [
-        "gst_faq_2018:ch24:q9",
         "gst_faq_2018:ch8:q21",
+        "gst_faq_2018:ch24:q9",
+        "gst_faq_2018:ch1:q30",
         "gst_faq_2018:ch9:q28",
-        "gst_faq_2018:ch15:q20",
-        "gst_faq_2018:ch1:q30"
+        "gst_faq_2018:ch24:q26"
       ],
-      "top_score": 1.304,
+      "top_score": 0.183,
       "hit1": 0,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.2,
+      "mrr": 0.3333333333333333,
       "gold": [
         "gst_faq_2018:ch1:q30"
       ]
@@ -879,17 +820,17 @@
       "author": "gemini",
       "question": "Do small shops in the composition scheme have to file GST returns every month?",
       "top5": [
-        "gst_faq_2018:ch12:q10",
+        "gst_faq_2018:ch12:q2",
         "gst_faq_2018:ch2:q31",
-        "gst_traders_faq:ch1:q16",
+        "gst_faq_2018:ch2:q17",
         "gst_traders_faq:ch1:q3",
-        "gst_faq_2018:ch2:q28"
+        "gst_traders_faq:ch1:q16"
       ],
-      "top_score": 5.675,
+      "top_score": 0.982,
       "hit1": 0,
       "hit5": 1,
-      "recall5": 1.0,
-      "mrr": 0.3333333333333333,
+      "recall5": 0.5,
+      "mrr": 0.2,
       "gold": [
         "gst_faq_2018:ch2:q28",
         "gst_traders_faq:ch1:q16"
@@ -901,17 +842,17 @@
       "author": "gemini",
       "question": "Under composition scheme, by what date do I pay the tax each quarter?",
       "top5": [
-        "gst_faq_2018:ch2:q22",
-        "gst_faq_2018:ch10:q28",
         "gst_traders_faq:ch1:q18",
-        "gst_faq_2018:ch12:q10",
-        "gst_traders_faq:ch1:q11"
+        "gst_faq_2018:ch2:q22",
+        "gst_traders_faq:ch1:q11",
+        "gst_faq_2018:ch10:q28",
+        "gst_faq_2018:ch2:q23"
       ],
-      "top_score": 5.903,
-      "hit1": 1,
+      "top_score": 0.945,
+      "hit1": 0,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 1.0,
+      "mrr": 0.5,
       "gold": [
         "gst_faq_2018:ch2:q22"
       ]
@@ -922,17 +863,17 @@
       "author": "gemini",
       "question": "I filed my GST return but didn't pay the full tax yet. Is my return still ok?",
       "top5": [
-        "gst_faq_2018:ch12:q24",
         "gst_faq_2018:ch7:q8",
-        "gst_faq_2018:ch12:q14",
+        "gst_faq_2018:ch13:q21",
+        "gst_faq_2018:ch12:q24",
         "gst_faq_2018:ch14:q26",
-        "gst_traders_faq:ch1:q16"
+        "gst_faq_2018:ch7:q85"
       ],
-      "top_score": 2.361,
-      "hit1": 0,
+      "top_score": 0.577,
+      "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.5,
+      "mrr": 1.0,
       "gold": [
         "gst_faq_2018:ch7:q8"
       ]
@@ -944,16 +885,16 @@
       "question": "Can I take credit for the GST I paid on raw materials for my business?",
       "top5": [
         "gst_rate_changes_2025:ch1:q23",
-        "gst_rate_changes_2025:ch1:q40",
-        "gst_traders_faq:ch1:q6",
         "gst_rate_changes_2025:ch1:q21",
-        "gst_faq_2018:ch10:q5"
+        "gst_rate_changes_2025:ch1:q6",
+        "gst_faq_2018:ch21:q21",
+        "gst_rate_changes_2025:ch1:q40"
       ],
-      "top_score": 5.174,
+      "top_score": 0.894,
       "hit1": 0,
-      "hit5": 0,
-      "recall5": 0.0,
-      "mrr": 0.0,
+      "hit5": 1,
+      "recall5": 1.0,
+      "mrr": 0.3333333333333333,
       "gold": [
         "gst_rate_changes_2025:ch1:q6"
       ]
@@ -965,12 +906,12 @@
       "question": "My product's GST rate came down in September, but I have a lot of old GST credit. Can I still use that credit to pay my GST?",
       "top5": [
         "gst_rate_changes_2025:ch1:q8",
-        "gst_rate_changes_2025:ch1:q9",
-        "gst_rate_changes_2025:ch1:q1",
-        "gst_faq_2018:ch21:q36",
-        "gst_faq_2018:ch1:q30"
+        "gst_faq_2018:ch1:q12",
+        "gst_faq_2018:ch21:q20",
+        "gst_faq_2018:ch10:q19",
+        "gst_faq_2018:ch24:q3"
       ],
-      "top_score": 5.185,
+      "top_score": 0.949,
       "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
@@ -986,16 +927,16 @@
       "question": "Some things I buy are used for both taxable and tax-free items I sell. Can I claim the full GST on them?",
       "top5": [
         "gst_faq_2018:ch10:q19",
-        "gst_faq_2018:ch8:q32",
+        "gst_faq_2018:ch24:q4",
         "gst_faq_2018:ch21:q10",
-        "gst_faq_2018:ch20:q3",
-        "gst_faq_2018:ch24:q4"
+        "gst_faq_2018:ch10:q25",
+        "gst_faq_2018:ch3:q2"
       ],
-      "top_score": 2.465,
+      "top_score": 0.628,
       "hit1": 0,
-      "hit5": 0,
-      "recall5": 0.0,
-      "mrr": 0.0,
+      "hit5": 1,
+      "recall5": 1.0,
+      "mrr": 0.25,
       "gold": [
         "gst_faq_2018:ch10:q25"
       ]
@@ -1006,17 +947,17 @@
       "author": "gemini",
       "question": "I'm moving my shop from normal GST to the composition scheme. What happens to the GST credit I already took on my stock?",
       "top5": [
-        "gst_traders_faq:ch1:q18",
-        "gst_faq_2018:ch24:q8",
-        "gst_faq_2018:ch2:q31",
-        "gst_faq_2018:ch2:q32",
-        "gst_faq_2018:ch2:q17"
+        "gst_faq_2018:ch10:q30",
+        "gst_faq_2018:ch2:q17",
+        "gst_faq_2018:ch1:q22",
+        "gst_traders_faq:ch1:q15",
+        "gst_faq_2018:ch10:q27"
       ],
-      "top_score": 0.852,
-      "hit1": 0,
-      "hit5": 0,
-      "recall5": 0.0,
-      "mrr": 0.0,
+      "top_score": 0.524,
+      "hit1": 1,
+      "hit5": 1,
+      "recall5": 1.0,
+      "mrr": 1.0,
       "gold": [
         "gst_faq_2018:ch10:q30"
       ]
@@ -1028,12 +969,12 @@
       "question": "in composition scheme can i claim back the gst my suppliers charge me?",
       "top5": [
         "gst_traders_faq:ch1:q18",
-        "gst_faq_2018:ch2:q32",
-        "gst_faq_2018:ch2:q45",
-        "gst_faq_2018:ch24:q8",
-        "gst_faq_2018:ch1:q22"
+        "gst_faq_2018:ch1:q22",
+        "gst_faq_2018:ch21:q10",
+        "gst_faq_2018:ch2:q17",
+        "gst_faq_2018:ch2:q21"
       ],
-      "top_score": 5.608,
+      "top_score": 0.775,
       "hit1": 0,
       "hit5": 0,
       "recall5": 0.0,
@@ -1051,10 +992,10 @@
         "gst_traders_faq:ch1:q7",
         "gst_faq_2018:ch2:q17",
         "gst_faq_2018:ch1:q22",
-        "gst_traders_faq:ch1:q15",
-        "gst_faq_2018:ch2:q25"
+        "gst_traders_faq:ch1:q8",
+        "gst_faq_2018:ch2:q19"
       ],
-      "top_score": 4.681,
+      "top_score": 0.923,
       "hit1": 0,
       "hit5": 1,
       "recall5": 0.5,
@@ -1071,12 +1012,12 @@
       "question": "I sell crochet bags on Meesho and my sales are small. Do I still need GST registration?",
       "top5": [
         "gst_faq_2018:ch7:q52",
-        "gst_traders_faq:ch1:q27",
+        "gst_faq_2018:ch3:q7",
         "gst_traders_faq:ch1:q2",
         "gst_faq_2018:ch7:q54",
-        "gst_faq_2018:ch3:q7"
+        "gst_traders_faq:ch1:q27"
       ],
-      "top_score": -1.72,
+      "top_score": 0.421,
       "hit1": 0,
       "hit5": 0,
       "recall5": 0.0,
@@ -1091,17 +1032,17 @@
       "author": "gemini",
       "question": "I sell my own products on my own website. Do I have to collect any extra tax from customers because it's online?",
       "top5": [
-        "gst_faq_2018:ch8:q32",
         "gst_faq_2018:ch8:q34",
-        "gst_faq_2018:ch3:q2",
+        "gst_faq_2018:ch8:q32",
+        "gst_faq_2018:ch8:q13",
         "gst_faq_2018:ch8:q21",
-        "gst_faq_2018:ch8:q13"
+        "gst_faq_2018:ch25:q7"
       ],
-      "top_score": 2.295,
-      "hit1": 0,
+      "top_score": 0.976,
+      "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.5,
+      "mrr": 1.0,
       "gold": [
         "gst_faq_2018:ch8:q34"
       ]
@@ -1113,12 +1054,12 @@
       "question": "When a customer returns an item bought online, how is that handled for the tax the marketplace collects?",
       "top5": [
         "gst_faq_2018:ch8:q21",
-        "gst_faq_2018:ch8:q32",
         "gst_faq_2018:ch8:q22",
-        "gst_faq_2018:ch8:q13",
-        "gst_faq_2018:ch2:q26"
+        "gst_faq_2018:ch24:q9",
+        "gst_faq_2018:ch8:q32",
+        "gst_faq_2018:ch8:q34"
       ],
-      "top_score": -0.231,
+      "top_score": 0.431,
       "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
@@ -1134,16 +1075,16 @@
       "question": "I got a notice for filing my GST return late. How much late fee do I have to pay?",
       "top5": [
         "gst_faq_2018:ch7:q85",
-        "gst_faq_2018:ch12:q18",
         "gst_faq_2018:ch12:q15",
-        "gst_faq_2018:ch12:q24",
-        "gst_faq_2018:ch13:q21"
+        "gst_faq_2018:ch12:q18",
+        "gst_faq_2018:ch13:q21",
+        "gst_faq_2018:ch12:q24"
       ],
-      "top_score": 6.03,
+      "top_score": 0.984,
       "hit1": 0,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.3333333333333333,
+      "mrr": 0.5,
       "gold": [
         "gst_faq_2018:ch12:q15"
       ]
@@ -1154,13 +1095,13 @@
       "author": "gemini",
       "question": "I run a home bakery and forgot to file a GST return. If I tell you my sales, can you calculate my penalty and interest?",
       "top5": [
-        "gst_faq_2018:ch12:q14",
-        "gst_faq_2018:ch24:q23",
+        "gst_faq_2018:ch15:q5",
+        "gst_faq_2018:ch15:q4",
         "gst_faq_2018:ch12:q2",
-        "gst_faq_2018:ch13:q16",
-        "gst_faq_2018:ch12:q22"
+        "gst_faq_2018:ch1:q28",
+        "gst_faq_2018:ch7:q32"
       ],
-      "top_score": -4.369,
+      "top_score": 0.022,
       "hit1": 0,
       "hit5": 0,
       "recall5": 0.0,
@@ -1175,13 +1116,13 @@
       "author": "gemini",
       "question": "I export some of my products and have GST credit I can't use. Can I get that money back?",
       "top5": [
-        "gst_traders_faq:ch1:q6",
+        "gst_faq_2018:ch21:q13",
+        "gst_faq_2018:ch14:q36",
         "gst_faq_2018:ch21:q10",
-        "gst_rate_changes_2025:ch1:q8",
-        "gst_faq_2018:ch21:q36",
-        "gst_faq_2018:ch21:q19"
+        "gst_traders_faq:ch1:q6",
+        "gst_faq_2018:ch14:q56"
       ],
-      "top_score": 3.578,
+      "top_score": 0.851,
       "hit1": 0,
       "hit5": 0,
       "recall5": 0.0,
@@ -1196,17 +1137,17 @@
       "author": "gemini",
       "question": "The GST on my raw materials is higher than on my finished product, so credit keeps piling up. Can I get a refund?",
       "top5": [
-        "gst_rate_changes_2025:ch1:q23",
         "gst_rate_changes_2025:ch1:q10",
-        "gst_rate_changes_2025:ch1:q21",
-        "gst_rate_changes_2025:ch1:q8",
-        "gst_faq_2018:ch14:q23"
+        "gst_rate_changes_2025:ch1:q42",
+        "gst_faq_2018:ch14:q23",
+        "gst_faq_2018:ch14:q84",
+        "gst_faq_2018:ch9:q31"
       ],
-      "top_score": 1.551,
-      "hit1": 0,
+      "top_score": 0.871,
+      "hit1": 1,
       "hit5": 1,
       "recall5": 1.0,
-      "mrr": 0.5,
+      "mrr": 1.0,
       "gold": [
         "gst_rate_changes_2025:ch1:q10"
       ]
@@ -1217,17 +1158,17 @@
       "author": "gemini",
       "question": "There's extra money sitting in my GST cash balance after paying tax. Can I get it refunded?",
       "top5": [
-        "gst_faq_2018:ch24:q23",
-        "gst_faq_2018:ch14:q19",
-        "gst_faq_2018:ch21:q10",
+        "gst_faq_2018:ch8:q25",
+        "gst_faq_2018:ch14:q85",
         "gst_faq_2018:ch7:q82",
-        "gst_faq_2018:ch24:q20"
+        "gst_faq_2018:ch14:q86",
+        "gst_faq_2018:ch24:q23"
       ],
-      "top_score": 0.232,
+      "top_score": 0.631,
       "hit1": 0,
-      "hit5": 0,
-      "recall5": 0.0,
-      "mrr": 0.1111111111111111,
+      "hit5": 1,
+      "recall5": 0.5,
+      "mrr": 0.25,
       "gold": [
         "gst_faq_2018:ch7:q39",
         "gst_faq_2018:ch14:q86"
@@ -1240,12 +1181,12 @@
       "question": "My monthly GST sales are about ₹80,000. Will a bank approve a business loan for my kirana shop?",
       "top5": [
         "gst_faq_2018:ch23:q4",
-        "gst_faq_2018:ch4:q7",
-        "gst_faq_2018:ch24:q3",
-        "gst_faq_2018:ch7:q73",
-        "gst_faq_2018:ch4:q5"
+        "gst_faq_2018:ch1:q12",
+        "gst_faq_2018:ch23:q14",
+        "gst_faq_2018:ch15:q33",
+        "gst_faq_2018:ch2:q16"
       ],
-      "top_score": -5.602
+      "top_score": 0.01
     },
     {
       "id": "g050",
@@ -1253,13 +1194,13 @@
       "author": "gemini",
       "question": "I have a salary and also sell crochet items on weekends. How do I show both incomes in my income tax return?",
       "top5": [
+        "gst_faq_2018:ch12:q2",
+        "gst_faq_2018:ch12:q13",
         "gst_faq_2018:ch7:q48",
-        "gst_faq_2018:ch8:q21",
-        "gst_faq_2018:ch13:q67",
-        "gst_faq_2018:ch7:q107",
-        "gst_faq_2018:ch12:q10"
+        "gst_faq_2018:ch8:q22",
+        "gst_faq_2018:ch7:q107"
       ],
-      "top_score": -8.677
+      "top_score": 0.001
     },
     {
       "id": "g051",
@@ -1269,11 +1210,11 @@
       "top5": [
         "gst_traders_faq:ch1:q18",
         "gst_faq_2018:ch2:q32",
-        "gst_faq_2018:ch2:q37",
-        "gst_faq_2018:ch24:q8",
-        "gst_traders_faq:ch1:q15"
+        "gst_faq_2018:ch2:q36",
+        "gst_traders_faq:ch1:q15",
+        "gst_faq_2018:ch1:q22"
       ],
-      "top_score": 4.541,
+      "top_score": 0.981,
       "hit1": 0,
       "hit5": 1,
       "recall5": 1.0,
