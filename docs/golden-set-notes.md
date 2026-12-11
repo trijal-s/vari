@@ -8,3 +8,5 @@ Reviewed only the misses (g001, g009, g013, g032, g039). Biased upward -> report
 - g001: label gap. traders:q7 answers with old Rs 75 lakh limit -> added as outdated, type -> freshness.
 - New g051: found while reviewing. traders:q18 (2017: yes, reverse charge) vs ch2:q32 (2018: no, removed 13.10.2017).
 Rule: a chunk is added only if it answers the question on its own, not just the topic.
+
+- g013: added gst_faq_2018:ch2:q20 to gold. Its answer includes the services allowance (10% of turnover or Rs 5 lakh) and notes the amendment was not yet in force in Dec 2018. Found while reviewing the freshness map (ch2:q20 is the newer version of traders:q10).

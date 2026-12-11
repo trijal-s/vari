@@ -18,6 +18,7 @@ from vari.retrieval import VectorSearch  # noqa: E402
 from vari.keyword import KeywordSearch
 from vari.hybrid import HybridSearch
 from vari.rerank import RerankSearch
+from vari.freshness import FreshSearch
 
 GOLDEN = Path("eval/golden.jsonl")
 RESULTS = Path("eval/results")
@@ -85,6 +86,8 @@ def make_searcher(method: str):
         return HybridSearch()
     if method == "rerank":
         return RerankSearch()
+    if method == "fresh":
+        return FreshSearch()
     sys.exit(f"Unknown method '{method}'. Use vector, keyword or hybrid.")
 
 
