@@ -17,6 +17,7 @@ class RerankSearch:
         self.base = base or HybridSearch()
         self.model = CrossEncoder(model_name, max_length=512)
         self.candidates = candidates
+        print(f"Reranker: {model_name} | candidates: {candidates}")
 
     def search(self, question: str, k: int = 5):
         hits = self.base.search(question, k=self.candidates)
