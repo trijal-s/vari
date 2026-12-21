@@ -115,6 +115,12 @@ data/         sources.md (PDFs and the index are not committed)
 
 ## Limitations
 
-- The documents are from 2017, 2018 and 2025. Rules may have changed since; Vari is not tax advice.
-- Questions worded far from the documents (for example "my small crochet business") can still miss the right chunk.
-- The refusal threshold was tuned on only 5 unanswerable questions.
+- **Dated sources:** the documents are from 2017, 2018 and 2025. Rules may have changed since; Vari is not tax advice.
+- **Everyday wording:** questions worded far from the documents (for example "my small crochet business") can still miss the right chunk. Query rewriting is the planned fix.
+- **Refusal threshold:** tuned on only 5 unanswerable questions, so it is fragile; a strict prompt rule acts as a second layer.
+- **Answers vary between runs:** the Gemini model used ignores temperature, so evaluations need repeated runs to trust small differences.
+- **Judge bias:** the LLM judge is the same model family as the answer model and may favour its style; its verdicts are spot-checked by hand.
+- **Latency:** about 13-19 seconds per answer on a laptop CPU (reranker ~5 s, LLM ~8-14 s). Streaming would improve how fast it feels.
+- **Free-tier limits:** Gemini rate limits and 503s can interrupt long evaluations; the eval retries network errors and resumes where it stopped.
+- **English only for now:** Tamil questions are planned.
+- **Label review:** labels were reviewed only for misses, which biases scores upward; results are reported before and after.
