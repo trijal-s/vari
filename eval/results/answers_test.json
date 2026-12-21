@@ -1,0 +1,116 @@
+{
+  "name": "test",
+  "summary": {
+    "correct": 100.0,
+    "faithful": 75.0,
+    "direct": 100.0,
+    "cited_gold": 100.0,
+    "cited_outdated_only": 0.0,
+    "answered_answerable": 100.0,
+    "refused_unanswerable": 100.0,
+    "avg_seconds": 21.72
+  },
+  "rows": [
+    {
+      "id": "g001",
+      "run": 0,
+      "type": "freshness",
+      "author": "trijal",
+      "question": "Is there an easier GST option for a small shop like mine?",
+      "answer": "Yes. If your turnover is below Rs. 20 Lakhs, you do not need to register under GST [2]. \n\nIf you do register, you can choose the optional Composition Scheme [1][4]. It is designed to make tax simple and reduce compliance costs for small taxpayers [1][4]. Under this scheme:\n- You pay tax every quarter as a percentage of your turnover instead of paying tax on every invoice [2][4].\n- You file returns quarterly instead of monthly [4].\n- It is available for small taxpayers with a turnover up to Rs. 75 lakhs (Rs. 50 lakhs in special category States) [1][2].",
+      "cited": [
+        "gst_traders_faq:ch1:q7",
+        "gst_traders_faq:ch1:q27",
+        "gst_faq_2018:ch2:q17"
+      ],
+      "refused": false,
+      "top_score": 1.7,
+      "seconds": 13.5,
+      "refusal_ok": true,
+      "cited_gold": true,
+      "cited_outdated_only": false,
+      "correct": true,
+      "faithful": true,
+      "direct": true,
+      "reason": "ok"
+    },
+    {
+      "id": "g002",
+      "run": 0,
+      "type": "freshness",
+      "author": "trijal",
+      "question": "Up to what yearly sales can I join the composition scheme?",
+      "answer": "You can join the composition scheme if your sales (turnover) in the previous financial year were up to Rs. 1 Crore [2]. \n\nFor special category States (except Jammu & Kashmir and Uttarakhand), the limit is up to Rs. 75 Lakhs [2]. This rule changed from an earlier 2017 limit of Rs. 75 Lakhs / Rs. 50 Lakhs [4].\n\nThe law now allows the government to increase this upper limit up to Rs. 1.5 Crore, but this change is not yet in force because the implementation date has not been notified [2].",
+      "cited": [
+        "gst_faq_2018:ch1:q22",
+        "gst_traders_faq:ch1:q12"
+      ],
+      "refused": false,
+      "top_score": 0.95,
+      "seconds": 15.9,
+      "refusal_ok": true,
+      "cited_gold": true,
+      "cited_outdated_only": false,
+      "correct": true,
+      "faithful": true,
+      "direct": true,
+      "reason": "ok"
+    },
+    {
+      "id": "g003",
+      "run": 0,
+      "type": "paraphrase",
+      "author": "trijal",
+      "question": "I run a beauty parlour. Can I use the composition scheme?",
+      "answer": "No, you cannot use the composition scheme [3]. \n\nAt present, service providers cannot apply for the composition scheme, unless they provide restaurant services [3]. \n\nA new rule has been added under the CGST (Amendment) Act, 2018 to allow some services (up to 10% of turnover or Rs. 5 lakhs, whichever is higher) [3]. However, this rule is not yet in force because the start date has not been notified yet [3].",
+      "cited": [
+        "gst_faq_2018:ch2:q21"
+      ],
+      "refused": false,
+      "top_score": -0.56,
+      "seconds": 54.0,
+      "refusal_ok": true,
+      "cited_gold": true,
+      "cited_outdated_only": false,
+      "correct": true,
+      "faithful": true,
+      "direct": true,
+      "reason": "ok"
+    },
+    {
+      "id": "g004",
+      "run": 0,
+      "type": "paraphrase",
+      "author": "trijal",
+      "question": "If my sales cross the composition limit in December, can I stay in the scheme till March?",
+      "answer": "No, you cannot stay in the composition scheme until 31st March [1]. \n\nYour option lapses on the exact day your sales exceed the threshold [1]. The rule changed in 2018 to raise this limit to Rs. 100 Lakhs/75 Lakhs [1], up from the 2017 limit of Rs. 75 Lakhs/50 Lakhs [2]. \n\nOnce you cross the limit, you must file an intimation to withdraw from the scheme using FORM GST CMP-04 within seven days [1].",
+      "cited": [
+        "gst_faq_2018:ch2:q23",
+        "gst_traders_faq:ch1:q12"
+      ],
+      "refused": false,
+      "top_score": 5.33,
+      "seconds": 18.9,
+      "refusal_ok": true,
+      "cited_gold": true,
+      "cited_outdated_only": false,
+      "correct": true,
+      "faithful": false,
+      "direct": true,
+      "reason": "The sources do not state that the rule changed in 2018 to raise the limit from the 2017 limit."
+    },
+    {
+      "id": "g005",
+      "run": 0,
+      "type": "unanswerable",
+      "author": "trijal",
+      "question": "Which bank gives the cheapest loan for a small shop?",
+      "answer": "I couldn't find this in my GST documents.",
+      "cited": [],
+      "refused": true,
+      "top_score": -7.42,
+      "seconds": 6.3,
+      "refusal_ok": true
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "name": "v1",
+  "summary": {
+    "correct": 0.0,
+    "faithful": 0.0,
+    "direct": 0.0,
+    "cited_gold": 0.0,
+    "cited_outdated_only": 0.0,
+    "answered_answerable": 0.0,
+    "refused_unanswerable": 100.0,
+    "avg_seconds": 5.116666666666666
+  },
+  "rows": [
+    {
+      "id": "g005",
+      "run": 0,
+      "type": "unanswerable",
+      "author": "trijal",
+      "question": "Which bank gives the cheapest loan for a small shop?",
+      "answer": "I couldn't find this in my GST documents.",
+      "cited": [],
+      "refused": true,
+      "top_score": -7.42,
+      "seconds": 5.8,
+      "refusal_ok": true
+    },
+    {
+      "id": "g007",
+      "run": 0,
+      "type": "unanswerable",
+      "author": "trijal",
+      "question": "i have job that pays 50k but i have other side hustles like yt,ugc and crochet bussiness while combining them i wiill get 1l i need to pay tax?",
+      "answer": "I couldn't find this in my GST documents.",
+      "cited": [],
+      "refused": true,
+      "top_score": -10.33,
+      "seconds": 5.4,
+      "refusal_ok": true
+    },
+    {
+      "id": "g008",
+      "run": 0,
+      "type": "unanswerable",
+      "author": "trijal",
+      "question": "how can i filw itr",
+      "answer": "I couldn't find this in my GST documents.",
+      "cited": [],
+      "refused": true,
+      "top_score": -7.4,
+      "seconds": 5.2,
+      "refusal_ok": true
+    },
+    {
+      "id": "g014",
+      "run": 0,
+      "type": "paraphrase",
+      "author": "gemini",
+      "question": "I have one shop in Chennai and another in Bangalore. Can I take the simpler scheme for only the Chennai shop?",
+      "answer": "I couldn't find this in my GST documents.",
+      "cited": [],
+      "refused": true,
+      "top_score": -7.96,
+      "seconds": 6.3,
+      "refusal_ok": false,
+      "cited_gold": false,
+      "cited_outdated_only": false,
+      "correct": false,
+      "faithful": true,
+      "direct": false,
+      "reason": "refused an answerable question"
+    },
+    {
+      "id": "g049",
+      "run": 0,
+      "type": "unanswerable",
+      "author": "gemini",
+      "question": "My monthly GST sales are about ₹80,000. Will a bank approve a business loan for my kirana shop?",
+      "answer": "I couldn't find this in my GST documents.",
+      "cited": [],
+      "refused": true,
+      "top_score": -5.6,
+      "seconds": 4.5,
+      "refusal_ok": true
+    },
+    {
+      "id": "g050",
+      "run": 0,
+      "type": "unanswerable",
+      "author": "gemini",
+      "question": "I have a salary and also sell crochet items on weekends. How do I show both incomes in my income tax return?",
+      "answer": "I couldn't find this in my GST documents.",
+      "cited": [],
+      "refused": true,
+      "top_score": -8.68,
+      "seconds": 3.5,
+      "refusal_ok": true
+    }
+  ]
+}
