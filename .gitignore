@@ -3,3 +3,5 @@ venv/
 __pycache__/
 data/raw/
 data/index/
+interviews.md
+eval/results/*.partial.jsonl

@@ -9,3 +9,5 @@ pydantic
 python-dotenv
 streamlit
 pytest
+fastapi
+uvicorn

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kadai Ledger · GST guide for small shops</title>
+  <style>
+    :root { --ink: #1F2937; --muted: #6B7280; --line: #E5E7EB; --brand: #0F766E; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Georgia, "Times New Roman", serif; color: var(--ink); background: #FCFCFA; }
+    header { border-bottom: 1px solid var(--line); background: #fff; }
+    .bar { max-width: 960px; margin: 0 auto; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between;
+      font-family: system-ui, sans-serif; }
+    .brand { font-weight: 800; font-size: 20px; color: var(--brand); letter-spacing: -.3px; }
+    nav a { margin-left: 20px; color: var(--muted); text-decoration: none; font-size: 14px; }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 20px 120px; }
+    .tag { font-family: system-ui, sans-serif; font-size: 13px; color: var(--brand); font-weight: 600; text-transform: uppercase; letter-spacing: .6px; }
+    h1 { font-size: 38px; line-height: 1.15; margin: 10px 0 12px; }
+    .meta { font-family: system-ui, sans-serif; color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    p { font-size: 18px; line-height: 1.75; }
+    h2 { font-size: 24px; margin-top: 36px; }
+    .callout { font-family: system-ui, sans-serif; background: #E6F4F1; border-left: 4px solid var(--brand); padding: 14px 18px;
+      border-radius: 8px; font-size: 15px; line-height: 1.6; }
+    footer { font-family: system-ui, sans-serif; text-align: center; color: var(--muted); font-size: 13px; padding: 30px 20px; border-top: 1px solid var(--line); }
+    @media (max-width: 600px) { h1 { font-size: 30px; } nav { display: none; } p { font-size: 17px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <div class="brand">Kadai Ledger</div>
+      <nav><a href="#">GST</a><a href="#">Invoices</a><a href="#">Small business</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="tag">GST basics</div>
+    <h1>The composition scheme, explained for small shops</h1>
+    <div class="meta">A plain-language guide · 5 min read</div>
+
+    <p>If you run a small shop, the regular GST system can feel like a lot of paperwork. The composition scheme is an
+      optional, simpler way for small taxpayers to pay GST: you pay tax at a fixed rate on your turnover instead of
+      working it out invoice by invoice.</p>
+
+    <h2>What changes when you opt in</h2>
+    <p>Life gets simpler, but there are trade-offs. A composition taxpayer cannot collect GST from customers on their
+      invoices, and cannot claim input tax credit on the GST they pay to suppliers. Not every business is eligible, and
+      the limits and conditions have changed over the years.</p>
+
+    <div class="callout"><strong>Have a question about your own shop?</strong> Use the GST helper in the corner. It
+      answers from official GST FAQs and shows the source for every answer.</div>
+
+    <h2>Is it right for you?</h2>
+    <p>It depends on your turnover, what you sell, whether you also provide services, and who your customers are. Rules
+      change, so always check the latest notifications or speak to a GST practitioner before deciding.</p>
+  </main>
+
+  <footer>Kadai Ledger is a fictional demo site for the Vari chat widget. Not tax advice.</footer>
+
+  <script src="vari-widget.js" data-api="/ask" data-title="Vari · GST helper"></script>
+</body>
+</html>

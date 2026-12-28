@@ -6,7 +6,9 @@
 
 Ask a question in everyday words ("I sell goods but also do small repair work. Can I still use the composition scheme?") and Vari answers from official GST FAQs, cites the exact FAQ it used, prefers the newer rule when old and new documents disagree, and says "I couldn't find this" instead of guessing.
 
-> Status: work in progress. Retrieval is done and evaluated; answer generation works and is being evaluated. A Streamlit demo is next.
+> Status: retrieval is built and evaluated. Answers work in a Streamlit app, over an HTTP API, and in a chat widget for any website. The full answer evaluation is in progress.
+
+Vari also powers the GST answers in [Kanakku](https://github.com/trijal-s/kanakku), an agent for a shop's accounts.
 
 ## Results
 
@@ -92,10 +94,39 @@ python eval/eval_retrieval.py fresh
 python eval/eval_answers.py --name v1
 ```
 
+### Try it
+
+Streamlit app:
+
+```bash
+streamlit run app/streamlit_app.py
+```
+
+HTTP API and website chat widget (this is also how Kanakku calls Vari):
+
+```bash
+uvicorn vari.api:app --port 8000
+```
+
+Open http://localhost:8000 for a sample shop page with the widget, or call the API directly:
+
+```bash
+curl -X POST http://localhost:8000/ask -H "Content-Type: application/json" -d '{"question": "Can a composition dealer charge GST on the bill?"}'
+```
+
+To add the widget to any page, include one script tag pointing at the API:
+
+```html
+<script src="vari-widget.js" data-api="https://your-server/ask"></script>
+```
+
 ## Project layout
 
 ```
-src/vari/     ingest, chunking, embeddings, retrieval, keyword, hybrid, rerank, freshness, answer
+src/vari/     ingest, chunking, embeddings, retrieval, keyword, hybrid, rerank, freshness, answer, api
+app/          Streamlit app
+web/          chat widget (vari-widget.js) and a sample page
+tests/        pytest tests, run in GitHub Actions
 eval/         golden set, retrieval and answer evaluation, label checks
 docs/         engineering notes
 data/         sources.md (PDFs and the index are not committed)
@@ -107,11 +138,13 @@ data/         sources.md (PDFs and the index are not committed)
 - [x] Golden set with label review
 - [x] Hybrid search, reranking, freshness
 - [x] Answers with citations and refusal
+- [x] Streamlit demo
+- [x] HTTP API and website chat widget
+- [x] Tests in CI (GitHub Actions)
 - [ ] Answer evaluation baseline and prompt v2
-- [ ] Streamlit demo
+- [ ] Evaluation in CI
 - [ ] Query rewriting for everyday wording
 - [ ] Tamil questions
-- [ ] CI with tests and evaluation
 
 ## Limitations
 
