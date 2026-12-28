@@ -24,7 +24,7 @@ SOURCE_NAMES = {
     "gst_traders_faq.pdf": "GST FAQ for traders (2017)",
 }
 
-SYSTEM_PROMPT = f"""You are Vari, a GST helper for small shop owners in India.
+PROMPT_V1 = f"""You are Vari, a GST helper for small shop owners in India.
 
 Rules:
 1. Answer ONLY from the numbered sources. Never use outside knowledge.
@@ -34,6 +34,24 @@ Rules:
 5. If a source says a rule is not yet in force, or gives a start date, mention it.
 6. Use plain, simple English and short sentences. Explain terms like ITC in a few words.
 7. Keep it under 120 words."""
+
+PROMPT_V2 = f"""You are Vari, a GST helper for small shop owners in India.
+
+Rules:
+1. Start with a direct answer to the question in the first sentence: yes, no, it depends, or the number asked for.
+2. Answer ONLY from the numbered sources. Do not add facts, definitions, numbers or advice that are not in them.
+3. After each fact, cite its source number in square brackets, like [1] or [2][3].
+4. If the sources do not answer the question, reply with exactly: "{NOT_FOUND}"
+5. If sources disagree, follow the newer document. Say what the newer FAQ says and what the older one said,
+   naming their dates. Do not say when a rule changed unless a source states it.
+6. If a source says a rule is not yet in force, say that clearly. Never present it as already applying.
+7. Connect the rule to the user's situation only when the sources support it
+   (for example, that repair work counts as a service).
+8. Read informal or misspelled questions for their meaning. Never repeat the user's broken wording.
+9. Use plain, simple English and short sentences. Keep it under 120 words."""
+
+PROMPTS = {"v1": PROMPT_V1, "v2": PROMPT_V2}
+PROMPT_VERSION = os.getenv("PROMPT_VERSION", "v1")
 
 
 @dataclass
@@ -47,9 +65,11 @@ class Answer:
 
 def build_llm():
     model = os.getenv("CHAT_MODEL", "google_genai:gemini-3.8-flash")
-    kwargs = {"temperature": 0}
+    kwargs = {}
     if model.startswith("google_genai"):
         kwargs.update(api_key=os.getenv("GEMINI_API_KEY"), timeout=60, max_retries=2)
+    else:
+        kwargs["temperature"] = 0
     llm = init_chat_model(model, **kwargs)
     fallback = os.getenv("FALLBACK_MODEL")
     if fallback:
@@ -76,7 +96,9 @@ def format_sources(hits) -> str:
 
 
 class Vari:
-    def __init__(self):
+    def __init__(self, prompt_version: str | None = None):
+        self.prompt_version = prompt_version or PROMPT_VERSION
+        self.system_prompt = PROMPTS[self.prompt_version]
         self.search = FreshSearch()
         self.llm = build_llm()
 
@@ -89,7 +111,7 @@ class Vari:
             return Answer(NOT_FOUND, [], ids, True, top)
 
         messages = [
-            ("system", SYSTEM_PROMPT),
+            ("system", getattr(self, "system_prompt", PROMPT_V1)),
             ("human", f"Sources:\n\n{format_sources(hits)}\n\nQuestion: {question}"),
         ]
         text = text_of(self.llm.invoke(messages))
@@ -106,7 +128,7 @@ if __name__ == "__main__":
     print(f"\n{result.text}\n")
     if not result.refused:
         print(DISCLAIMER)
-    print(f"\n[top score {result.top_score:.2f} | refused: {result.refused}]")
+    print(f"\n[prompt {vari.prompt_version} | top score {result.top_score:.2f} | refused: {result.refused}]")
     for cid in result.cited:
         chunk = vari.search.by_id[cid]
         print(f"  cited {cid}: {field(chunk, 'question')[:90]}")
